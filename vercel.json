@@ -1,0 +1,8 @@
+{
+  "builds": [
+    { "src": "nyondoproject/wsgi.py", "use": "@vercel/python" }
+  ],
+  "routes": [
+    { "src": "/(.*)", "dest": "nyondoproject/wsgi.py" }
+  ]
+}
