@@ -16,4 +16,4 @@ sqlparse==0.5.5
 tzdata==2026.1
 virtualenv==21.2.4
 whitenoise==6.12.0
-echo "gunicorn" >> requirements.txt
+gunicorn
